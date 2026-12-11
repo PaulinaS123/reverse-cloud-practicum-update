@@ -101,6 +101,36 @@ Through this experience, I have strengthened my skills in:
 - Technical collaboration
 - Design-to-development communication
 
+
+## Design Process and Visual Artifacts
+
+### Information Architecture
+
+I developed an information architecture that separates teacher and student functionality while maintaining a shared course content structure. This helped define navigation, product scope, and feature priorities.
+
+![Reverse Cloud Information Architecture](images/information-architecture.webp)
+
+### Teacher User Flow
+
+I designed the proposed instructor workflow for importing, validating, converting, viewing, and exporting Canvas course backups. The flow also considers error handling, conversion progress, and recovery options.
+
+![Teacher User Flow](images/teacher-user-flow.webp)
+
+### Student User Flow — Iteration 2
+
+I refined the student experience to support read-only access to published course materials. This iteration introduces caching confirmation, offline availability indicators, and recovery options for inaccessible or partially cached courses.
+
+![Student User Flow](images/student-user-flow.webp)
+
+### Teacher Dashboard — Annotated Wireframes
+
+I translated the user flows into interface wireframes covering course import, file validation, conversion processing, error recovery, success confirmation, course navigation, and export options.
+
+The annotations communicate expected functionality and interaction behavior to support design-to-development collaboration.
+
+![Teacher Dashboard Wireframes](images/teacher-dashboard-wireframes.webp)
+
+
 ## Next Steps
 
 Moving forward, my objectives are to:
